@@ -3,3 +3,5 @@
 *.zip
 runs/
 logs/
+.venv/
+dataset/
